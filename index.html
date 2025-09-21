@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Стрелковый клуб 7.62 - место концентрации и энергии, где сосредоточенность и меткость воплощаются в идеальном выстреле.">
+    <link rel="stylesheet" href="./src/fonts/stylesheet.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./src/css/main.css">
+    <title>762</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navigation">
+                <div class="navigation__left">
+                    <div class="navigation__logo">
+                        <img class="navigation__logo-img" src="/src/images/svg/header-logo.svg" alt="762" width="48" height="20">
+                    </div>
+                    <ul class="navigation__menu">
+                        <li><a href="#" class="navigation__link">Стрельба</a></li>
+                        <li><a href="#" class="navigation__link">Арсенал</a></li>
+                        <li><a href="#" class="navigation__link">О клубе</a></li>
+                        <li><a href="#" class="navigation__link">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="navigation__right">
+                    <a href="#" class="navigation__cert">
+                        Сертификаты
+                        <img src="/src/images/icons/gift-fill.png" alt="Сертификаты" width="24" height="24">
+                    </a>
+                    <a href="#" class="navigation__phone">
+                        <span>+7 (495) 106-09-56</span>
+                        <img src="/src/images/icons/icon-phone.svg" alt="Телефон" width="24" height="24">
+                    </a>
+                    <button class="navigation__button">Заказать звонок
+                        <img src="/src/images/icons/icon-phone-right.svg" alt="" width="24" height="24">
+                    </button>
+                    <button class="navigation__menu-toggle" aria-label="Открыть меню">
+                        <img src="/src/images/icons/icon-menu.svg" alt="Меню" class="navigation__menu-icon" width="20" height="20">
+                        <img src="/src/images/icons/icon-close.svg" alt="Закрыть" class="navigation__close-icon" width="24" height="24" style="display: none;">
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="navigation__mobile-menu" id="mobileMenu">
+        <div class="navigation__mobile-content">
+            <nav class="navigation__mobile-nav">
+                <ul class="navigation__mobile-nav-list">
+                    <li class="navigation__mobile-nav-item navigation__mobile-nav-item--expandable">
+                        <div class="navigation__mobile-nav-link navigation__mobile-nav-link--parent">
+                            <span>СТРЕЛЬБА</span>
+                            <img class="navigation__mobile-nav-icon" src="/src/images/icons/icon-arrow-down.svg" alt="Arrow down" width="24" height="24">
+                        </div>
+                        <ul class="navigation__mobile-nav-sublist">
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Программы</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Организация мероприятий</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Интерактивный тир</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Подарочные сертификаты</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Прайс-лист</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="navigation__mobile-nav-item navigation__mobile-nav-item--expandable">
+                        <div class="navigation__mobile-nav-link navigation__mobile-nav-link--parent">
+                            <span>АРСЕНАЛ</span>
+                            <img class="navigation__mobile-nav-icon" src="/src/images/icons/icon-arrow-down.svg" alt="Arrow down" width="24" height="24">
+                        </div>
+                        <ul class="navigation__mobile-nav-sublist">
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Пистолет</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Винтовка</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Травматическое</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Карабин</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="navigation__mobile-nav-item navigation__mobile-nav-item--expandable">
+                        <div class="navigation__mobile-nav-link navigation__mobile-nav-link--parent">
+                            <span>О КЛУБЕ</span>
+                            <img class="navigation__mobile-nav-icon" src="/src/images/icons/icon-arrow-down.svg" alt="Arrow down" width="24" height="24">
+                        </div>
+                        <ul class="navigation__mobile-nav-sublist">
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Наш клуб</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Инструкторы</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Арсеналы</a>
+                            </li>
+                            <li class="navigation__mobile-nav-subitem">
+                                <a href="#" class="navigation__mobile-nav-sublink">Аренда</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="navigation__mobile-nav-item">
+                        <a href="#" class="navigation__mobile-nav-link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="navigation__mobile-contact">
+                <div class="navigation__mobile-contact-item">
+                    <div class="navigation__mobile-contact-label">Адрес</div>
+                    <div class="navigation__mobile-contact-value title title--medium">г. Москва, <br> улица 3-я Хорошёвская, д. 23А</div>
+                </div>
+                <div class="navigation__mobile-contact-item">
+                    <div class="navigation__mobile-contact-label">Телефон</div>
+                    <div class="navigation__mobile-contact-value title title--medium">+7 (495) 032-46-52</div>
+                </div>
+
+                <div class="navigation__mobile-social">
+                    <a href="#" class="navigation__mobile-social-link">
+                        <img src="/src/images/icons/icon-telegram.svg" alt="Telegram" width="20" height="20">
+                    </a>
+                    <a href="#" class="navigation__mobile-social-link">
+                        <img src="/src/images/icons/icon-vk.svg" alt="VKontakte" width="20" height="20">
+                    </a>
+                    <a href="#" class="navigation__mobile-social-link">
+                        <img src="/src/images/icons/icon-instagram.svg" alt="Instagram" width="20" height="20">
+                    </a>
+                    <a href="#" class="navigation__mobile-social-link">
+                        <img src="/src/images/icons/icon-whatsapp.svg" alt="WhatsApp" width="20" height="20">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title title">СТРЕЛКОВЫЙ<br>КЛУБ 7.62</h1>
+                <p class="hero__description description">Место концентрации и энергии, где сосредоточенность<br>и меткость воплощаются в идеальном выстреле.</p>
+            </div>
+        </div>
+        <img class="hero__bottom-line" src="/src/images/graphics/hero-bottom-line.png" alt="Hero bottom line" width="100%" height="100%">
+    </section>
+
+    <main>
+        <!-- Programs Section -->
+        <section class="programs-section">
+
+            <!-- Programs Filter -->
+            <div class="programs-filter">
+                <div class="container">
+                    <div class="programs-filter__wrapper">
+                        <h3 class="programs-filter__title title--medium">
+                            <img src="/src/images/icons/icon-x.svg" alt="Arrow left" width="20" height="20">
+                            Программы
+                        </h3>
+                        <div class="programs-filter__buttons">
+                            <label class="programs-filter__btn programs-filter__btn--active">
+                                <input type="checkbox" class="visually-hidden" checked>
+                                <span class="btn">Пистолет</span>
+                            </label>
+                            <label class="programs-filter__btn">
+                                <input type="checkbox" class="visually-hidden">
+                                <span class="btn">Карабин</span>
+                            </label>
+                            <label class="programs-filter__btn">
+                                <input type="checkbox" class="visually-hidden">
+                                <span class="btn">Винтовка</span>
+                            </label>
+                            <label class="programs-filter__btn">
+                                <input type="checkbox" class="visually-hidden">
+                                <span class="btn">Травматическое</span>
+                            </label>
+                            <a href="#" class="btn btn--hover">Все программы
+                                <img src="/src/images/icons/icon-arrow-right.svg" alt="Arrow right" width="24" height="24">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Programs Content -->
+            <div class="programs-content">
+                <div class="container">
+                    <div class="programs-content__wrapper">
+                        <div class="programs-content__left">
+                            <h3 class="programs-content__title title title--large">ПИСТОЛЕТ</h3>
+                        </div>
+                        <div class="programs-content__right">
+                            <p class="programs-content__description description">
+                                Если вы новичок в мире оружия, рекомендуем начать знакомство со стрелковой культурой с пистолетов.
+                            </p>
+                            <button class="programs-content__btn text">
+                                Смотреть больше
+                                <img src="/src/images/svg/arrow-right-s-line.svg" alt="Arrow right" width="16" height="16">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Programs Card List -->
+            <div class="container">
+                <ul class="programs-card-list">
+                    <li class="program-card">
+                        <div class="program-card__media image-object-fit">
+                            <img class="program-card__image" src="/src/images/photos/programs-card-img-1.jpg" alt="Programs card list item 1" width="100%" height="100%">
+                            <div class="program-card__info">
+                                <span class="program-card__info-item">Людей 4</span>
+                                <span class="program-card__info-item">Выстрелов 30</span>
+                                <span class="program-card__info-item">Галлерея 25м</span>
+                            </div>
+                        </div>
+                        <div class="program-card__content">
+                            <h4 class="title title--medium program-card__title">Старт Пистолет (50)</h4>
+                            <p class="description program-card__description ">Откройте для себя лето в ярких красках с нашей эксклюзивной стрелковой программой</p>
+                            <div class="title title--medium program-card__price">22 200 ₽</div>
+
+                            <div class="program-card__actions">
+                                <button class="btn program-card__button--more">Подробнее
+                                    <img src="/src/images/icons/icon-arrow-right.svg" alt="Arrow right" width="30" height="24">
+                                </button>
+                                <button class="btn program-card__button--icon">
+                                    <img src="./src/images/icons/icon-phone.svg" alt="Phone" width="24" height="24">
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="program-card">
+                        <div class="program-card__media image-object-fit">
+                            <img class="program-card__image" src="/src/images/photos/programs-card-img-1.jpg" alt="Programs card list item 1" width="100%" height="100%">
+                        </div>
+                        <div class="program-card__content">
+                            <h4 class="title title--medium program-card__title">Старт Пистолет (50)</h4>
+                            <p class="description program-card__description ">Откройте для себя лето в ярких красках с нашей эксклюзивной стрелковой программой</p>
+                            <div class="title title--medium program-card__price">22 200 ₽</div>
+
+                            <div class="program-card__actions">
+                                <button class="btn program-card__button--more">Подробнее
+                                    <img src="/src/images/icons/icon-arrow-right.svg" alt="Arrow right" width="30" height="24">
+                                </button>
+                                <button class="btn program-card__button--icon">
+                                    <img src="./src/images/icons/icon-phone.svg" alt="Phone" width="24" height="24">
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="program-card">
+                        <div class="program-card__media image-object-fit">
+                            <img class="program-card__image" src="/src/images/photos/programs-card-img-1.jpg" alt="Programs card list item 1" width="100%" height="100%">
+                        </div>
+                        <div class="program-card__content">
+                            <h4 class="title title--medium program-card__title">Старт Пистолет (50)</h4>
+                            <p class="description program-card__description ">Откройте для себя лето в ярких красках с нашей эксклюзивной стрелковой программой</p>
+                            <div class="title title--medium program-card__price">22 200 ₽</div>
+
+                            <div class="program-card__actions">
+                                <button class="btn program-card__button--more">Подробнее
+                                    <img src="/src/images/icons/icon-arrow-right.svg" alt="Arrow right" width="30" height="24">
+                                </button>
+                                <button class="btn program-card__button--icon">
+                                    <img src="./src/images/icons/icon-phone.svg" alt="Phone" width="24" height="24">
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="program-card">
+                        <div class="program-card__media image-object-fit">
+                            <img class="program-card__image" src="/src/images/photos/programs-card-img-1.jpg" alt="Programs card list item 1" width="100%" height="100%">
+                        </div>
+                        <div class="program-card__content">
+                            <h4 class="title title--medium program-card__title">Старт Пистолет (50)</h4>
+                            <p class="description program-card__description ">Откройте для себя лето в ярких красках с нашей эксклюзивной стрелковой программой</p>
+                            <div class="title title--medium program-card__price">22 200 ₽</div>
+
+                            <div class="program-card__actions">
+                                <button class="btn program-card__button--more">Подробнее
+                                    <img src="/src/images/icons/icon-arrow-right.svg" alt="Arrow right" width="30" height="24">
+                                </button>
+                                <button class="btn program-card__button--icon">
+                                    <img src="./src/images/icons/icon-phone.svg" alt="Phone" width="24" height="24">
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="program-card">
+                        <div class="program-card__media image-object-fit">
+                            <img class="program-card__image" src="/src/images/photos/programs-card-img-1.jpg" alt="Programs card list item 1" width="100%" height="100%">
+                        </div>
+                        <div class="program-card__content">
+                            <h4 class="title title--medium program-card__title">Старт Пистолет (50)</h4>
+                            <p class="description program-card__description ">Откройте для себя лето в ярких красках с нашей эксклюзивной стрелковой программой</p>
+                            <div class="title title--medium program-card__price">22 200 ₽</div>
+
+                            <div class="program-card__actions">
+                                <button class="btn program-card__button--more">Подробнее
+                                    <img src="/src/images/icons/icon-arrow-right.svg" alt="Arrow right" width="30" height="24">
+                                </button>
+                                <button class="btn program-card__button--icon">
+                                    <img src="./src/images/icons/icon-phone.svg" alt="Phone" width="24" height="24">
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="program-card">
+                        <div class="program-card__media image-object-fit">
+                            <img class="program-card__image" src="/src/images/photos/programs-card-img-1.jpg" alt="Programs card list item 1" width="100%" height="100%">
+                        </div>
+                        <div class="program-card__content">
+                            <h4 class="title title--medium program-card__title">Старт Пистолет (50)</h4>
+                            <p class="description program-card__description ">Откройте для себя лето в ярких красках с нашей эксклюзивной стрелковой программой</p>
+                            <div class="title title--medium program-card__price">22 200 ₽</div>
+
+                            <div class="program-card__actions">
+                                <button class="btn program-card__button--more">Подробнее
+                                    <img src="/src/images/icons/icon-arrow-right.svg" alt="Arrow right" width="30" height="24">
+                                </button>
+                                <button class="btn program-card__button--icon">
+                                    <img src="./src/images/icons/icon-phone.svg" alt="Phone" width="24" height="24">
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="container">
+                <!-- Gift-certificate -->
+                <div class="gift-certificate">
+                    <div class="gift-certificate__content">
+                        <h4 class="title title--large gift-certificate__title">Подарочные сертификаты</h4>
+                        <p class="description gift-certificate__description">Если вы новичок в мире оружия, рекомендуем начать знакомство со стрелковой культурой с пистолетов. </p>
+                        <a href="#" class="btn">Выбрать сертификат
+                            <img src="/src/images/icons/icon-arrow-right.svg" alt="Arrow right" width="24" height="24">
+                        </a>
+                    </div>
+                    <div class="gift-certificate__image">
+                        <img src="/src/images/svg/gift-certificate-img.svg" alt="Gift certificate" width="596px" height="410px">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./src/js/main.js"></script>
+</body>
+
+</html>

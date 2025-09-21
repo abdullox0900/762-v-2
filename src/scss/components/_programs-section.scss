@@ -1,0 +1,240 @@
+.programs-section {
+    margin: $section-spacing-lg 0; // Keep large padding on desktop
+
+    @media only screen and (max-width: 768px) {
+        margin: 6rem 0;
+    }
+}
+
+// ==========================================================================
+// PROGRAMS FILTER COMPONENT
+// ==========================================================================
+
+.programs-filter {
+    margin-bottom: $section-spacing;
+
+    @media only screen and (max-width: 1024px) {
+        .container {
+            padding: 0;
+        }
+
+        margin-bottom: 2.4rem;
+    }
+
+    &__wrapper {
+        margin: 0 auto;
+        padding: 0 1.5rem;
+        @include flexbox(row, center, space-between);
+        padding: $spacing-sm-3 $spacing-md;
+        border: $border-width solid rgba(255, 255, 255, 0.12);
+        border-radius: 10px;
+
+        @media only screen and (max-width: 1080px) {
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            @include flexbox-gap(column, start, space-between, $spacing-lg);
+            border-radius: 0;
+            border: none;
+            border-bottom: $border-width solid rgba(255, 255, 255, 0.12);
+            padding: 0 1.5rem 2.4rem 1.5rem;
+        }
+    }
+
+    &__title {
+        @include flexbox-gap(row, center, center, $spacing-md);
+
+        @media only screen and (max-width: 1024px) {
+            img {
+                filter: brightness(30%) saturate(30%);
+            }
+        }
+    }
+
+    &__buttons {
+        @include flexbox-gap(row, center, center, $spacing-sm);
+        align-items: stretch;
+
+        @media only screen and (max-width: 1024px) {
+            @include flexbox-gap(row, center, start, $spacing-sm);
+            width: 100vw;
+            margin-left: calc(-50vw + 50%);
+            padding: 0 1.5rem;
+            overflow-x: auto;
+            overflow-y: hidden;
+            white-space: nowrap;
+            flex-wrap: nowrap;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none; // Firefox
+            -ms-overflow-style: none; // IE/Edge
+
+            &::-webkit-scrollbar {
+                display: none; // Chrome/Safari
+            }
+
+            // Ensure all child elements maintain their natural width
+            >* {
+                flex-shrink: 0;
+            }
+        }
+    }
+
+    &__btn {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        flex-shrink: 0; // Prevent buttons from shrinking
+
+        img {
+            width: 2.4rem;
+            height: 2.4rem;
+        }
+
+        .btn {
+            height: 100%;
+            min-height: 5.4rem;
+            display: flex;
+            align-items: center;
+            white-space: nowrap; // Prevent text wrapping
+        }
+
+        input[type="checkbox"]:checked+.btn {
+            background-color: $yellow-100;
+            color: $black;
+        }
+    }
+}
+
+// ==========================================================================
+// PROGRAMS CONTENT COMPONENT
+// =============
+
+.programs-card-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.6rem;
+    margin-bottom: $section-spacing;
+
+    @media only screen and (max-width: 1024px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media only screen and (max-width: 660px) {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    @media only screen and (max-width: 425px) {
+        gap: 1rem;
+    }
+}
+
+.programs-content {
+    margin-bottom: $section-spacing;
+
+    @media only screen and (max-width: 1024px) {
+        margin-bottom: 4rem;
+
+        .container {
+            padding: 0 1.5rem;
+        }
+    }
+
+    &__wrapper {
+        @include flexbox(row, start, space-between);
+
+        @media only screen and (max-width: 768px) {
+            @include flexbox(column, start, space-between);
+        }
+    }
+
+    &__right {
+        @include flexbox(column, start, center);
+        max-width: 41rem;
+    }
+
+    &__title {
+        @media only screen and (max-width: 768px) {
+            font-size: 2.1rem;
+            margin-bottom: 1.6rem;
+        }
+    }
+
+    &__description {
+        opacity: 0.5;
+        margin-bottom: $spacing-lg;
+
+        @media only screen and (max-width: 768px) {
+            margin-bottom: 1.1rem;
+        }
+
+        @media only screen and (max-width: 425px) {
+            font-size: 1.4rem;
+        }
+    }
+
+    &__btn {
+        @include flexbox-gap(row, center, center, $spacing-xs);
+        color: $white;
+    }
+}
+
+// ==========================================================================
+// GIFT-CERTIFICATE COMPONENT
+// =============
+
+.gift-certificate {
+    @include flexbox(row, center, space-between);
+    padding: 10rem 6rem;
+    background-color: $black-13;
+    border-radius: 8px;
+
+    @media only screen and (max-width: 1024px) {
+        padding: 6rem 3rem;
+    }
+
+    @media only screen and (max-width: 768px) {
+        @include flexbox(column-reverse, center, center);
+        gap: 4rem;
+    }
+
+    @media only screen and (max-width: 425px) {
+        padding: 2.4rem;
+    }
+
+    &__content {
+        @include flexbox(column, start, start);
+        max-width: 46.2rem;
+    }
+
+    &__title {
+        margin-bottom: $spacing-lg;
+
+        @media only screen and (max-width: 768px) {
+            font-size: 2.1rem;
+        }
+    }
+
+    &__description {
+        margin-bottom: $spacing-lg;
+        opacity: 0.5;
+    }
+
+    &__image {
+        max-width: 59.6rem;
+        min-height: 45rem;
+
+        @media only screen and (max-width: 1024px) {
+            max-width: 45rem;
+            min-height: 35rem;
+        }
+
+        @media only screen and (max-width: 425px) {
+            min-height: 21.1rem;
+        }
+    }
+
+    .btn {
+        @include flexbox-gap(row, center, start, 8.1rem);
+        padding: 1.4rem 1.6rem;
+    }
+}
